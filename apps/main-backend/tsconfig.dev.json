@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@features/*": ["features/*"],
+      "@lib/*": ["lib/*"],
+      "@middlewares/*": ["middlewares/*"],
+      "@shared/*": ["shared/*"],
+      "@medcord/core": ["../../../packages/core/src/index.ts"],
+      "@medcord/core/*": ["../../../packages/core/src/*"],
+      "@medcord/rbac": ["../../../packages/rbac/src/index.ts"],
+      "@medcord/rbac/*": ["../../../packages/rbac/src/*"]
+    }
+  }
+}
