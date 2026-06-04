@@ -8,8 +8,6 @@ const EnvSchema = z.object({
   APP_BASE_URL: z.string().url(),
   WEB_BASE_URL: z.string().url(),
 
-  DATA_LAYER_BASE_URL: z.string().url(),
-
   MONGODB_URI: z.string().min(1),
 
   JWT_ACCESS_SECRET: z.string().min(32),

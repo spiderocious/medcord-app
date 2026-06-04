@@ -68,7 +68,6 @@ NODE_ENV=development
 PORT=8085
 APP_BASE_URL=http://localhost:8085
 WEB_BASE_URL=http://localhost:5173
-DATA_LAYER_BASE_URL=<data-service-url>
 MONGODB_URI=mongodb://localhost:27017/medcord
 JWT_ACCESS_SECRET=<min-32-char-secret>
 JWT_REFRESH_SECRET=<min-32-char-secret>

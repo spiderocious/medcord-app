@@ -30,7 +30,6 @@ JWT_ACCESS_EXPIRES_IN=15m
 JWT_REFRESH_EXPIRES_IN=30d
 APP_BASE_URL=http://localhost:8085
 WEB_BASE_URL=http://localhost:5173
-DATA_LAYER_BASE_URL=http://localhost:9000
 ```
 
 ### 0.2 Test personas (seeded by setup script)
