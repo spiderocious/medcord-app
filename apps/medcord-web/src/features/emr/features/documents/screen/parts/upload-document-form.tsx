@@ -15,7 +15,7 @@ const CATEGORY_OPTIONS: ReadonlyArray<{ value: ChartDocumentCategory; label: str
 
 const INPUT_CLS = 'mt-1 block w-full rounded-lg border border-forest-900/20 bg-white px-3 py-2 text-sm text-charcoal-900 focus:border-forest-900 focus:outline-none';
 
-const FILE_SERVICE = import.meta.env.VITE_FILE_SERVICE as string ?? 'https://go-file-service-production.up.railway.app';
+const FILE_SERVICE = import.meta.env.VITE_FILE_SERVICE as string ?? 'https://go-file-service.brimble.app';
 
 async function uploadFile(file: File): Promise<string> {
   const ext = file.name.split('.').pop() ?? '';

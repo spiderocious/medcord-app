@@ -144,12 +144,12 @@ EP `HOSPITAL_ASSETS(hospitalId)` is correct.
 
 ## 3. FILE UPLOAD SERVICE
 
-Base URL: `https://go-file-service-production.up.railway.app`
+Base URL: `https://go-file-service.brimble.app`
 
 ### Flow (always this sequence)
 ```ts
 // Step 1: get upload URI (call right before upload, not at page load)
-const res = await fetch(`https://go-file-service-production.up.railway.app/get-upload-uri?ext=jpg`)
+const res = await fetch(`https://go-file-service.brimble.app/get-upload-uri?ext=jpg`)
 const { key, uri } = await res.json()
 // key = permanent identifier to save to DB. uri = expires in 15min.
 
@@ -164,7 +164,7 @@ await fetch(uri, {
 
 // Step 4: get view URL when displaying (call fresh each time, don't cache URI)
 const { uri: viewUri } = await (
-  await fetch(`https://go-file-service-production.up.railway.app/get-file-uri?key=${encodeURIComponent(key)}`)
+  await fetch(`https://go-file-service.brimble.app/get-file-uri?key=${encodeURIComponent(key)}`)
 ).json()
 // uri expires in 1 hour; service handles caching
 ```
@@ -178,7 +178,7 @@ const { uri: viewUri } = await (
 
 ### Utility function to put in `shared/helpers/file-upload.ts`
 ```ts
-const FILE_SERVICE = 'https://go-file-service-production.up.railway.app'
+const FILE_SERVICE = 'https://go-file-service.brimble.app'
 
 export async function getUploadUri(ext: string): Promise<{ key: string; uri: string }> {
   const res = await fetch(`${FILE_SERVICE}/get-upload-uri?ext=${ext}`)

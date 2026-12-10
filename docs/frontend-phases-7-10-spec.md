@@ -79,7 +79,7 @@ mt-1 block w-full rounded-lg border border-forest-900/20 bg-white px-3 py-2 text
 ### File upload flow (file-service)
 
 ```
-BASE_URL = https://go-file-service-production.up.railway.app
+BASE_URL = https://go-file-service.brimble.app
 
 1. GET /get-upload-uri?ext=<ext>  → { key, uri, expires_in }
 2. PUT uri  body=file  Content-Type=file.type
@@ -97,7 +97,7 @@ Rules:
 // Shared helper — already exists in documents-screen.tsx, extract to shared helper if needed
 async function uploadFileToService(file: File): Promise<string> {
   const ext = file.name.split('.').pop() ?? '';
-  const res = await fetch(`https://go-file-service-production.up.railway.app/get-upload-uri?ext=${ext}`);
+  const res = await fetch(`https://go-file-service.brimble.app/get-upload-uri?ext=${ext}`);
   const { key, uri } = await res.json() as { key: string; uri: string };
   const upload = await fetch(uri, { method: 'PUT', body: file, headers: { 'Content-Type': file.type } });
   if (!upload.ok) throw new Error('File upload failed.');
@@ -105,7 +105,7 @@ async function uploadFileToService(file: File): Promise<string> {
 }
 
 async function getFileUrl(key: string): Promise<string> {
-  const res = await fetch(`https://go-file-service-production.up.railway.app/get-file-uri?key=${encodeURIComponent(key)}`);
+  const res = await fetch(`https://go-file-service.brimble.app/get-file-uri?key=${encodeURIComponent(key)}`);
   const { uri } = await res.json() as { uri: string };
   return uri;
 }

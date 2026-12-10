@@ -381,7 +381,7 @@ All chart tests use John Doe's patient code. Navigate to `/h/hospital-a/patients
 | E7-04 | File picker accepts file selection | File input responds to file | Test with a real file |
 | E7-05 | "Mark as sensitive" checkbox works | Checkbox toggleable | Check/uncheck it |
 | E7-06 | Upload success — document appears in list; toast shown | Title, category, date, Sensitive indicator (if checked) in list | Upload a file, check list |
-| E7-07 | **Critical bug to verify:** hardcoded production URL `https://go-file-service-production.up.railway.app` | `documents-screen.tsx` has `const FILE_SERVICE = 'https://go-file-service-production.up.railway.app'` — no env var. Must work in QA env (it calls a live Railway service) but should be `VITE_FILE_SERVICE_URL`. Document as config violation. | Attempt upload; if service is live, upload succeeds. If not, observe error handling. |
+| E7-07 | **Critical bug to verify:** hardcoded production URL `https://go-file-service.brimble.app` | `documents-screen.tsx` has `const FILE_SERVICE = 'https://go-file-service.brimble.app'` — no env var. Must work in QA env (it calls a live Railway service) but should be `VITE_FILE_SERVICE_URL`. Document as config violation. | Attempt upload; if service is live, upload succeeds. If not, observe error handling. |
 | E7-08 | File upload failure shows error toast | Red toast with error message | Simulate by uploading invalid file type or disconnecting |
 | E7-09 | **Bug to document:** no document download/view link | Documents are uploaded but have no "Download" or "View" button. `fileKey` is stored but not exposed in the UI. | Check list item for any action buttons |
 | E7-10 | **Bug to document:** `CATEGORY_OPTIONS.map()` in JSX | Meemaw violation in modal. | Source-level only |

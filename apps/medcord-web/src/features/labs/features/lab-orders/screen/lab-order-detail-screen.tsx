@@ -22,7 +22,7 @@ import {
 import { ResultSignoffPanel } from './parts/result-signoff-panel.tsx';
 import type { LabOrder, LabOrderStatus, LabStateHistory } from '../../../shared/types/lab.ts';
 
-const FILE_SERVICE = import.meta.env.VITE_FILE_SERVICE as string ?? 'https://go-file-service-production.up.railway.app';
+const FILE_SERVICE = import.meta.env.VITE_FILE_SERVICE as string ?? 'https://go-file-service.brimble.app';
 
 async function uploadFileToService(file: File): Promise<string> {
   const ext = file.name.split('.').pop() ?? '';

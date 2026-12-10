@@ -285,7 +285,7 @@ All 8 EMR + Labs screen files have their form components defined in the same fil
 | CC-29 | **P1** | `profile-actions.tsx:111-164` | `document.getElementById('dept')`, `document.getElementById('toHospId')` etc. — DOM queries bypass React state in CheckinForm, AdmitForm, TransferForm |
 | CC-29 | **P1** | `medications-screen.tsx:113-114` | `document.getElementById('medStatus')`, `document.getElementById('medReason')` in UpdateMedicationForm |
 | CC-29 | **P1** | `access-log-screen.tsx:17` | `document.getElementById('breakGlassReason')` in BreakGlassForm |
-| CC-30 | **P1** | `documents-screen.tsx:30` | `const FILE_SERVICE = 'https://go-file-service-production.up.railway.app'` — hardcoded production URL, no env var |
+| CC-30 | **P1** | `documents-screen.tsx:30` | `const FILE_SERVICE = 'https://go-file-service.brimble.app'` — hardcoded production URL, no env var |
 | CC-30 | **P1** | `lab-order-detail-screen.tsx:23` | Same hardcoded production URL |
 | CC-31 | **P1** | `lab-orders-screen.tsx:126` | `patientId=""` hardcoded for all hospital-wide lab orders — all orders have no patient association |
 | CC-32 | **P1** | `patient-register-screen.tsx` | No `onError` handler on registration mutation — registration failures silently discarded |

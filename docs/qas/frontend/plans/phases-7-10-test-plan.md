@@ -503,7 +503,7 @@ Run these after completing functional tests for each phase.
 | CC-BUG-01 | No `onError` handler in `useAdvanceLabStatus` mutation | Silent failure when advancing lab status | `lab-order-detail-screen.tsx` (inline form) | P1 |
 | CC-BUG-02 | No `onError` handler in `useRecordLabResult` mutation | Silent failure when recording result | `lab-order-detail-screen.tsx` (inline form) | P1 |
 | CC-BUG-03 | `order.sampleCollectedAt!` non-null assertion | Crash risk if `sampleCollectedAt` is undefined | `lab-order-detail-screen.tsx` | P1 |
-| CC-BUG-04 | `hardcoded FILE_SERVICE` URL | `https://go-file-service-production.up.railway.app` in lab-order-detail-screen.tsx — no env var | `lab-order-detail-screen.tsx` | P2 |
+| CC-BUG-04 | `hardcoded FILE_SERVICE` URL | `https://go-file-service.brimble.app` in lab-order-detail-screen.tsx — no env var | `lab-order-detail-screen.tsx` | P2 |
 | CC-BUG-05 | `item.reviewedAt!` non-null assertion | Crash risk if `reviewedAt` undefined on approved/rejected item | `review-item-screen.tsx:224` | P1 |
 | CC-BUG-06 | BUG-CRIT-01 still applies | `activeHospitalId` null until sessionStorage workaround applied — all screens affected | All screens using `useAuth()` | P0 |
 | CC-BUG-07 | Blank-state flicker in search screen | Single-character query removes prompt without showing results — blank state | `search-screen.tsx:103` | P3 |
